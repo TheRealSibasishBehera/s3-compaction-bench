@@ -1,0 +1,13 @@
+# Compiled binary
+bench
+*.exe
+
+# Local environment files
+*.env
+BUCKET.env
+
+# Editor cruft
+.vscode/
+.idea/
+*.swp
+.DS_Store

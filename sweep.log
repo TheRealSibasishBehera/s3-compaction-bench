@@ -1,0 +1,124 @@
+--- run conc=100 spread=256 ---
+2026/05/28 05:14:48 benchmark: bucket=<bucket> region=eu-north-1 conc=100 spread=256 src=chunks/ dst=compacted-1779938088-c100-s256/
+2026/05/28 05:15:07 listed 164000 source keys in chunks/
+2026/05/28 05:15:23 benchmark: 20000 / 164000 in 16s (1248 COPY/sec)
+2026/05/28 05:15:39 benchmark: 40000 / 164000 in 31s (1257 COPY/sec)
+2026/05/28 05:15:55 benchmark: 60000 / 164000 in 47s (1264 COPY/sec)
+2026/05/28 05:16:11 benchmark: 80000 / 164000 in 1m3s (1264 COPY/sec)
+2026/05/28 05:16:27 benchmark: 100000 / 164000 in 1m19s (1262 COPY/sec)
+2026/05/28 05:16:42 benchmark: 120000 / 164000 in 1m34s (1268 COPY/sec)
+2026/05/28 05:16:58 benchmark: 140000 / 164000 in 1m50s (1271 COPY/sec)
+2026/05/28 05:17:13 benchmark: 160000 / 164000 in 2m5s (1270 COPY/sec)
+
+RESULT:
+| 100 | 256 | 2m9.144s | 1270 | 74ms | 139ms | 0 | 20% |
+2026/05/28 05:17:17 done: 164000 copied, 0 retry-exhausted SlowDowns, 0 other failures
+2026/05/28 05:17:17 cpu: mean=20.1% peak=34.2% samples=515
+--- run conc=500 spread=256 ---
+2026/05/28 05:17:17 benchmark: bucket=<bucket> region=eu-north-1 conc=500 spread=256 src=chunks/ dst=compacted-1779938237-c500-s256/
+2026/05/28 05:17:35 listed 164000 source keys in chunks/
+2026/05/28 05:17:40 benchmark: 20000 / 164000 in 4s (4182 COPY/sec)
+2026/05/28 05:17:45 benchmark: 40000 / 164000 in 10s (3885 COPY/sec)
+2026/05/28 05:17:51 benchmark: 60000 / 164000 in 15s (3796 COPY/sec)
+2026/05/28 05:17:56 benchmark: 80000 / 164000 in 21s (3753 COPY/sec)
+2026/05/28 05:18:02 benchmark: 100000 / 164000 in 26s (3725 COPY/sec)
+2026/05/28 05:18:08 benchmark: 120000 / 164000 in 32s (3705 COPY/sec)
+2026/05/28 05:18:13 benchmark: 140000 / 164000 in 37s (3694 COPY/sec)
+2026/05/28 05:18:19 benchmark: 160000 / 164000 in 43s (3686 COPY/sec)
+
+RESULT:
+| 500 | 256 | 58.177s | 2819 | 77ms | 1.752s | 0 | 45% |
+2026/05/28 05:18:33 done: 164000 copied, 0 retry-exhausted SlowDowns, 0 other failures
+2026/05/28 05:18:33 cpu: mean=44.8% peak=77.7% samples=231
+--- run conc=1000 spread=256 ---
+2026/05/28 05:18:33 benchmark: bucket=<bucket> region=eu-north-1 conc=1000 spread=256 src=chunks/ dst=compacted-1779938313-c1000-s256/
+2026/05/28 05:18:52 listed 164000 source keys in chunks/
+2026/05/28 05:18:53 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 3 available, 5 requested
+2026/05/28 05:18:53 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 3 available, 5 requested
+2026/05/28 05:18:53 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 3 available, 5 requested
+2026/05/28 05:18:53 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 3 available, 5 requested
+2026/05/28 05:18:53 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 3 available, 5 requested
+2026/05/28 05:18:56 benchmark: 20000 / 164000 in 4s (4517 COPY/sec)
+2026/05/28 05:19:02 benchmark: 40000 / 164000 in 9s (4181 COPY/sec)
+2026/05/28 05:19:07 benchmark: 60000 / 164000 in 14s (4073 COPY/sec)
+2026/05/28 05:19:12 benchmark: 80000 / 164000 in 19s (4017 COPY/sec)
+2026/05/28 05:19:18 benchmark: 100000 / 164000 in 25s (3914 COPY/sec)
+2026/05/28 05:19:24 benchmark: 120000 / 164000 in 31s (3803 COPY/sec)
+2026/05/28 05:19:30 benchmark: 140000 / 164000 in 37s (3714 COPY/sec)
+2026/05/28 05:19:36 benchmark: 160000 / 164000 in 43s (3639 COPY/sec)
+
+RESULT:
+| 1000 | 256 | 1m4.311s | 2518 | 70ms | 3.558s | 0 | 55% |
+2026/05/28 05:19:56 done: 161941 copied, 0 retry-exhausted SlowDowns, 2059 other failures
+2026/05/28 05:19:56 cpu: mean=54.8% peak=239.3% samples=256
+--- run conc=2000 spread=256 ---
+2026/05/28 05:19:56 benchmark: bucket=<bucket> region=eu-north-1 conc=2000 spread=256 src=chunks/ dst=compacted-1779938396-c2000-s256/
+2026/05/28 05:20:16 listed 164000 source keys in chunks/
+2026/05/28 05:20:17 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 3 available, 5 requested
+2026/05/28 05:20:17 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 2 available, 5 requested
+2026/05/28 05:20:17 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 3 available, 5 requested
+2026/05/28 05:20:17 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 4 available, 5 requested
+2026/05/28 05:20:17 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 2 available, 5 requested
+2026/05/28 05:20:21 benchmark: 20000 / 164000 in 4s (4581 COPY/sec)
+2026/05/28 05:20:26 benchmark: 40000 / 164000 in 9s (4280 COPY/sec)
+2026/05/28 05:20:31 benchmark: 60000 / 164000 in 14s (4123 COPY/sec)
+2026/05/28 05:20:36 benchmark: 80000 / 164000 in 19s (4093 COPY/sec)
+2026/05/28 05:20:41 benchmark: 100000 / 164000 in 24s (4077 COPY/sec)
+2026/05/28 05:20:46 benchmark: 120000 / 164000 in 29s (4043 COPY/sec)
+2026/05/28 05:20:51 benchmark: 140000 / 164000 in 35s (3984 COPY/sec)
+
+RESULT:
+| 2000 | 256 | 50.084s | 3148 | 370ms | 2.534s | 0 | 61% |
+2026/05/28 05:21:06 done: 157653 copied, 0 retry-exhausted SlowDowns, 6347 other failures
+2026/05/28 05:21:06 cpu: mean=60.8% peak=290.2% samples=199
+--- run conc=4000 spread=256 ---
+2026/05/28 05:21:06 benchmark: bucket=<bucket> region=eu-north-1 conc=4000 spread=256 src=chunks/ dst=compacted-1779938466-c4000-s256/
+2026/05/28 05:21:25 listed 164000 source keys in chunks/
+2026/05/28 05:21:26 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 4 available, 5 requested
+2026/05/28 05:21:26 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 4 available, 5 requested
+2026/05/28 05:21:26 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 4 available, 5 requested
+2026/05/28 05:21:26 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 4 available, 5 requested
+2026/05/28 05:21:26 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 4 available, 5 requested
+2026/05/28 05:21:30 benchmark: 20000 / 164000 in 4s (4530 COPY/sec)
+2026/05/28 05:21:35 benchmark: 40000 / 164000 in 9s (4288 COPY/sec)
+2026/05/28 05:21:39 benchmark: 60000 / 164000 in 14s (4252 COPY/sec)
+2026/05/28 05:21:45 benchmark: 80000 / 164000 in 19s (4125 COPY/sec)
+2026/05/28 05:21:49 benchmark: 100000 / 164000 in 24s (4145 COPY/sec)
+2026/05/28 05:21:55 benchmark: 120000 / 164000 in 30s (3975 COPY/sec)
+2026/05/28 05:22:02 benchmark: 140000 / 164000 in 36s (3862 COPY/sec)
+
+RESULT:
+| 4000 | 256 | 44.024s | 3390 | 714ms | 3.786s | 0 | 85% |
+2026/05/28 05:22:09 done: 149221 copied, 0 retry-exhausted SlowDowns, 14779 other failures
+2026/05/28 05:22:09 cpu: mean=85.4% peak=328.2% samples=175
+--- run conc=1000 spread=1 ---
+2026/05/28 05:22:09 benchmark: bucket=<bucket> region=eu-north-1 conc=1000 spread=1 src=chunks/ dst=compacted-1779938529-c1000-s1/
+2026/05/28 05:22:29 listed 164000 source keys in chunks/
+2026/05/28 05:22:34 benchmark: 20000 / 164000 in 4s (4746 COPY/sec)
+2026/05/28 05:22:35 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 4 available, 5 requested
+2026/05/28 05:22:35 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 4 available, 5 requested
+2026/05/28 05:22:35 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 4 available, 5 requested
+2026/05/28 05:22:35 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 4 available, 5 requested
+2026/05/28 05:22:35 copy failed: operation error S3: CopyObject, failed to get rate limit token, retry quota exceeded, 4 available, 5 requested
+2026/05/28 05:22:38 benchmark: 40000 / 164000 in 8s (4486 COPY/sec)
+2026/05/28 05:22:43 benchmark: 60000 / 164000 in 13s (4365 COPY/sec)
+2026/05/28 05:22:48 benchmark: 80000 / 164000 in 18s (4312 COPY/sec)
+2026/05/28 05:22:53 benchmark: 100000 / 164000 in 23s (4280 COPY/sec)
+2026/05/28 05:22:58 benchmark: 120000 / 164000 in 28s (4258 COPY/sec)
+2026/05/28 05:23:02 benchmark: 140000 / 164000 in 32s (4243 COPY/sec)
+2026/05/28 05:23:07 benchmark: 160000 / 164000 in 37s (4230 COPY/sec)
+
+RESULT:
+| 1000 | 1 | 46.123s | 3524 | 67ms | 2.382s | 0 | 68% |
+2026/05/28 05:23:16 done: 162539 copied, 0 retry-exhausted SlowDowns, 1461 other failures
+2026/05/28 05:23:16 cpu: mean=68.1% peak=264.3% samples=183
+
+=== RESULTS ===
+| Concurrency | Dest spread | Wall-clock | COPY/sec | p50 lat | p99 lat | 503s | client CPU |
+|-------------|-------------|------------|----------|---------|---------|------|------------|
+| 100 | 256 | 2m9.144s | 1270 | 74ms | 139ms | 0 | 20% |
+| 500 | 256 | 58.177s | 2819 | 77ms | 1.752s | 0 | 45% |
+| 1000 | 256 | 1m4.311s | 2518 | 70ms | 3.558s | 0 | 55% |
+| 2000 | 256 | 50.084s | 3148 | 370ms | 2.534s | 0 | 61% |
+| 4000 | 256 | 44.024s | 3390 | 714ms | 3.786s | 0 | 85% |
+| 1000 | 1 | 46.123s | 3524 | 67ms | 2.382s | 0 | 68% |
